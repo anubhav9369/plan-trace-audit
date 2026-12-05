@@ -1,0 +1,4 @@
+{"step_id": "s1", "ts": "2026-12-05T09:00:00Z", "modality": "text", "kind": "approve", "ref": "evidence/approval.txt", "note": "Approved the refund for order 4417"}
+{"step_id": "s2", "ts": "2026-12-05T09:01:00Z", "modality": "image", "kind": "approve", "ref": "evidence/approval-screenshot.png", "note": "Screenshot of the approval screen"}
+{"step_id": "s3", "ts": "2026-12-05T09:05:00Z", "modality": "text", "kind": "send", "ref": "evidence/refund-receipt.txt", "note": "Refund sent to the customer"}
+{"step_id": "s3", "ts": "2026-12-05T09:06:00Z", "modality": "audio", "kind": "send", "ref": "evidence/confirmation-call.mp3", "note": "Voice note confirming the refund was sent"}

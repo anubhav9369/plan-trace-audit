@@ -1,0 +1,8 @@
+trace                        events steps  no-ref  1-mod secrets  verdict
+clean-trace.jsonl                 4     3       0      0       0  PASS
+gappy-trace.jsonl                 3     3       1      1       1  FAIL
+    [GAP] line 1: event has no evidence ref
+    [FAIL] line 3: email in note
+    [GAP] timestamps run out of order
+    [GAP] step s2: irreversible send proven by a single modality
+overall: FAIL (2 traces: 1 PASS, 0 GAPS, 1 FAIL)

@@ -1,0 +1,3 @@
+{"step_id": "s1", "ts": "2026-12-05T10:00:00Z", "modality": "text", "kind": "approve", "ref": "", "note": "Approved the deploy, no evidence attached"}
+{"step_id": "s2", "ts": "2026-12-05T10:05:00Z", "modality": "text", "kind": "send", "ref": "evidence/deploy-log.txt", "note": "Deploy sent to production"}
+{"step_id": "s3", "ts": "2026-12-05T10:02:00Z", "modality": "text", "kind": "note", "ref": "evidence/rollback-plan.md", "note": "Rollback plan ready — ping anubhav@example.com if it fails"}
